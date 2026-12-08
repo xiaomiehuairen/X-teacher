@@ -1,0 +1,4 @@
+interface:
+  display_name: "X-teacher"
+  short_description: "核对课程资料覆盖，以清晰层次和逐步例题讲解，配套练习解析与打印讲义"
+  default_prompt: "请使用 $x-teacher 核对这份课程资料的覆盖范围，按清晰的知识层次讲解重点，逐步推演例子，并按需要配套习题与解析。"
